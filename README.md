@@ -17,11 +17,11 @@ Supported on Windows 10 and Windows 11. Moreover it requires [WebView2](https://
 
 ### Dark
 
-[![lumi-gui-dark.png](https://i.postimg.cc/hhWTX79k/lumi-gui-dark.png)](https://postimg.cc/H8zVKnvz)
+<a href="https://files.catbox.moe/y8pg7b.png"><img src="https://files.catbox.moe/y8pg7b.png" alt="Lumi_Dark"></a>
 
 ### Light
 
-[![lumi-gui-light.png](https://i.postimg.cc/K8bpV16y/lumi-gui-light.png)](https://postimg.cc/HVSt8kWS)
+<a href="https://files.catbox.moe/7808ij.png"><img src="https://files.catbox.moe/7808ij.png" alt="Lumi_Light"></a>
 
 ## Building from source
 
